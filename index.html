@@ -198,6 +198,99 @@
     .btns{flex-direction:row}
     .btn{flex:1}
   }
+
+  /* ================= HOME v3 ================= */
+  @keyframes orb1{0%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(16px,-20px,0) scale(1.14)}100%{transform:translate3d(0,0,0) scale(1)}}
+  @keyframes orb2{0%{transform:translate3d(0,0,0) scale(1.06)}50%{transform:translate3d(-18px,14px,0) scale(.94)}100%{transform:translate3d(0,0,0) scale(1.06)}}
+  @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  #scr-home{gap:14px}
+  .topbar{display:flex;align-items:center;gap:10px;padding:2px 2px 0;animation:rise .4s both}
+  .logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;flex:0 0 auto;
+    background:linear-gradient(135deg,#6366f1,#22d3ee);box-shadow:0 10px 24px rgba(99,102,241,.42)}
+  .logo svg{width:22px;height:22px;fill:#08122b}
+  .logo-tx{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+  .logo-tx b{font-size:16.5px;font-weight:900;letter-spacing:-.2px}
+  .logo-tx span{font-size:11.5px;font-weight:700;color:var(--mut)}
+  .qtotal{margin-inline-start:auto;font-size:11.5px;font-weight:800;color:#c7d2fe;white-space:nowrap;
+    background:rgba(99,102,241,.16);border:1px solid rgba(99,102,241,.34);padding:6px 10px;border-radius:999px}
+
+  .hero{position:relative;overflow:hidden;border-radius:26px;border:1px solid rgba(165,180,252,.22);
+    background:linear-gradient(160deg,#1b2551,#121a33 58%,#0e1530);
+    box-shadow:0 24px 60px rgba(0,0,0,.5);animation:rise .5s .04s both}
+  .hero-orb{position:absolute;border-radius:50%;filter:blur(44px);pointer-events:none}
+  .hero-orb.o1{width:230px;height:230px;top:-96px;inset-inline-start:-64px;background:#6366f1;opacity:.55;animation:orb1 9s ease-in-out infinite}
+  .hero-orb.o2{width:200px;height:200px;bottom:-96px;inset-inline-end:-56px;background:#22d3ee;opacity:.4;animation:orb2 11s ease-in-out infinite}
+  .hero-body{position:relative;padding:20px 18px 18px;display:flex;flex-direction:column;gap:9px}
+  .hero h1{margin:0;font-size:29px;line-height:1.28;font-weight:900;letter-spacing:-.6px;
+    background:linear-gradient(100deg,#ffffff,#c7d2fe 42%,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{margin:0;font-size:13.5px;line-height:1.7;font-weight:700;color:#b9c4e0}
+  .chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:3px}
+  .chipx{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;color:#cbd5f5;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:5px 10px;border-radius:999px}
+  .chipx i{width:7px;height:7px;border-radius:50%;background:#94a3b8;display:block}
+  .chipx .ci{width:13px;height:13px;fill:#a5b4fc}
+  .chipx.ok{color:#bbf7d0;border-color:rgba(34,197,94,.38);background:rgba(34,197,94,.12)}
+  .chipx.ok i{background:#22c55e;box-shadow:0 0 8px #22c55e}
+  .chipx.bad{color:#fecaca;border-color:rgba(239,68,68,.38);background:rgba(239,68,68,.12)}
+  .chipx.bad i{background:#ef4444;box-shadow:0 0 8px #ef4444}
+  .cta{margin-top:9px;display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border:none;border-radius:18px;
+    background:linear-gradient(100deg,#6366f1,#22d3ee 92%);color:#08122b;font-family:inherit;cursor:pointer;
+    box-shadow:0 16px 32px rgba(34,211,238,.26),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .12s}
+  .cta:active{transform:scale(.985)}
+  .cta-ic{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:rgba(8,18,43,.92);flex:0 0 auto}
+  .cta-ic svg{width:17px;height:17px;fill:#67e8f9;margin-inline-start:2px}
+  .cta-tx{display:flex;flex-direction:column;align-items:flex-start;line-height:1.3;text-align:start}
+  .cta-tx b{font-size:16px;font-weight:900}
+  .cta-tx i{font-size:11.5px;font-weight:800;font-style:normal;color:rgba(8,18,43,.68)}
+
+  .modes{gap:4px;padding:4px;border-radius:16px;background:rgba(255,255,255,.045);border:1px solid var(--line);animation:rise .5s .08s both}
+  .modes button{padding:11px 6px;border-radius:12px;font-size:14.5px;transition:background .2s,color .2s}
+  .modes button.on{background:linear-gradient(120deg,#6366f1,#22d3ee);color:#08122b;box-shadow:0 8px 20px rgba(99,102,241,.32)}
+
+  .solo{display:flex;flex-direction:column;gap:14px;animation:rise .5s .1s both}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .tile{display:flex;flex-direction:column;gap:5px;align-items:flex-start;text-align:start;padding:14px 13px;
+    border-radius:18px;border:1px solid var(--line);background:linear-gradient(165deg,#1c2650,#141d3b);
+    color:var(--txt);font-family:inherit;cursor:pointer;transition:transform .12s,border-color .2s}
+  .tile:active{transform:scale(.975)}
+  .ticon{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;margin-bottom:3px}
+  .ticon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .t-wheel .ticon{background:rgba(251,191,36,.15);border:1px solid rgba(251,191,36,.34)}
+  .t-wheel .ticon{color:#fbbf24}
+  .t-run .ticon{background:rgba(34,211,238,.13);border:1px solid rgba(34,211,238,.3)}
+  .t-run .ticon{color:#67e8f9}
+  .tile b{font-size:15px;font-weight:900}
+  .tile i{font-size:11.5px;font-weight:700;color:var(--mut);font-style:normal;line-height:1.45}
+
+  .block{display:flex;flex-direction:column;gap:8px}
+  .block-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 2px;
+    font-size:12.5px;font-weight:800;color:var(--mut)}
+  .block-h b{font-size:11.5px;font-weight:800;color:#a5b4fc}
+  .lens{gap:7px}
+  .lens button{padding:11px 0;border-radius:13px;font-size:14.5px}
+  .lens.lvrow{gap:6px}
+  .lens.lvrow button{font-size:12px;font-weight:800;padding:11px 1px;letter-spacing:-.2px}
+  .lens button.on{background:linear-gradient(120deg,rgba(99,102,241,.38),rgba(34,211,238,.2));
+    border-color:rgba(129,140,248,.7);color:#fff;box-shadow:0 8px 18px rgba(99,102,241,.22)}
+
+  .cats{grid-template-columns:1fr 1fr;gap:9px}
+  .cat{padding:12px 12px;border-radius:16px;gap:9px;background:linear-gradient(165deg,#1b2547,#151e3a);
+    border:1px solid rgba(255,255,255,.08)}
+  .cat .ic{font-size:17px;width:33px;height:33px;border-radius:11px;display:grid;place-items:center;
+    background:rgba(255,255,255,.06);flex:0 0 auto;color:var(--c)}
+  .cat .ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .cat .cnt{font-size:10.5px;color:#8b98ba;background:rgba(255,255,255,.05);border-radius:999px;padding:2px 7px}
+  .cat.all{background:linear-gradient(120deg,rgba(99,102,241,.35),rgba(34,211,238,.18));border-color:rgba(165,180,252,.5);font-size:15.5px}
+
+  .panel{border-radius:20px;padding:16px;background:linear-gradient(165deg,#1b2547,#141d3b)}
+  .panel h2{font-size:16px}
+  .panel p{font-size:12.5px}
+  .btn{border-radius:14px;padding:14px;font-size:15px}
+  .btn.primary{background:linear-gradient(100deg,#6366f1,#22d3ee);color:#08122b;box-shadow:0 12px 26px rgba(99,102,241,.3)}
+  .field input{border-radius:13px;font-size:15.5px}
+  @media (prefers-reduced-motion:reduce){
+    .hero-orb,.topbar,.hero,.modes,.solo{animation:none}
+  }
 </style>
 </head>
 <body>
@@ -205,50 +298,85 @@
 
   <!-- ============ HOME ============ -->
   <section id="scr-home" class="screen on">
-    <div class="brand">
-      <h1>امتحن نفسك</h1>
-      <p>أسئلة في كل المجالات… كل صح نقطة، وكل غلط نقطة تنقص</p>
-      <div class="rule">
-        <span class="pill up">صح +1</span>
-        <span class="pill down">غلط −1</span>
-        <span class="pill">٢٥ ثانية للسؤال</span>
+    <header class="topbar">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M13.2 2.2 4.4 13.6h6.1l-1.1 8.2 8.9-11.6h-6.2l1.1-8z"/></svg>
+      </div>
+      <div class="logo-tx">
+        <b>امتحن نفسك</b>
+        <span>كويز سريع · نقطة لكل صح</span>
+      </div>
+      <div class="qtotal" id="qTotal">سؤال</div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-orb o1"></div>
+      <div class="hero-orb o2"></div>
+      <div class="hero-body">
+        <h1>جاهز تتحدى نفسك؟</h1>
+        <p>أسئلة في كل المجالات، من السهل للمستحيل. كل إجابة صح نقطة… وكل غلط تنقص.</p>
+        <div class="chips">
+          <span class="chipx ok"><i></i>صح +1</span>
+          <span class="chipx bad"><i></i>غلط −1</span>
+          <span class="chipx"><svg viewBox="0 0 24 24" class="ci"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 5v5.6l4.2 2.5-.9 1.5-5.3-3.1V7z"/></svg>٢٥ ثانية للسؤال</span>
+        </div>
+        <button class="cta" id="quickStart">
+          <span class="cta-ic"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="cta-tx"><b>ابدأ جولة سريعة</b><i>أسئلة من كل المجالات</i></span>
+        </button>
       </div>
     </div>
 
-    <div class="modes">
+    <div class="modes" role="tablist">
       <button id="modeSolo" class="on">العب لوحدك</button>
       <button id="modeOnline">أونلاين مع صاحبك</button>
     </div>
 
     <!-- solo -->
-    <div id="soloBox" style="display:flex;flex-direction:column;gap:12px">
-      <button class="wheelstart" id="wheelStart">🎡 العجلة — لف والمجال يجي لوحده</button>
-      <div class="or">أو اختار المجال بنفسك</div>
-      <div class="sect-title">الجولة كام سؤال؟</div>
-      <div class="lens" id="lens">
-        <button data-n="10">١٠</button>
-        <button data-n="15" class="on">١٥</button>
-        <button data-n="25">٢٥</button>
+    <div id="soloBox" class="solo">
+      <div class="tiles">
+        <button class="tile t-wheel" id="wheelStart">
+          <span class="ticon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 3.4v17.2M3.4 12h17.2M6 6l12 12M18 6 6 18"/><circle cx="12" cy="12" r="2.1"/></svg></span>
+          <b>العجلة</b><i>لف والمجال يجي لوحده</i>
+        </button>
+        <button class="tile t-run" id="runStart">
+          <span class="ticon"><svg viewBox="0 0 24 24"><path d="M3.8 17 9.4 11.4l3 3 7.8-7.8"/><path d="M14.8 6.6h5.4v5.4"/><path d="M3.8 20.4h16.4"/></svg></span>
+          <b>رحلة صاعدة</b><i>المستوى يعلى مع كل صح</i>
+        </button>
       </div>
-      <div class="sect-title">المستوى</div>
-      <div class="lens lvrow" id="lensLv">
-        <button data-lv="0" class="on">الكل</button>
-        <button data-lv="1">سهل</button>
-        <button data-lv="2">متوسط</button>
-        <button data-lv="3">صعب</button>
-        <button data-lv="4">مستحيل</button>
+
+      <div class="block">
+        <div class="block-h"><span>عدد الأسئلة في الجولة</span><b id="lenNow">١٥</b></div>
+        <div class="lens" id="lens">
+          <button data-n="10">١٠</button>
+          <button data-n="15" class="on">١٥</button>
+          <button data-n="25">٢٥</button>
+        </div>
       </div>
-      <button class="wheelstart" id="runStart">🚀 رحلة صاعدة — المستوى يعلى مع إجاباتك الصح</button>
-      <div class="sect-title">اختار المجال وابدأ</div>
-      <div class="cats" id="cats"></div>
+
+      <div class="block">
+        <div class="block-h"><span>المستوى</span></div>
+        <div class="lens lvrow" id="lensLv">
+          <button data-lv="0" class="on">الكل</button>
+          <button data-lv="1">سهل</button>
+          <button data-lv="2">متوسط</button>
+          <button data-lv="3">صعب</button>
+          <button data-lv="4">مستحيل</button>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-h"><span>اختار المجال</span><b>دوس وابدأ فورًا</b></div>
+        <div class="cats" id="cats"></div>
+      </div>
       <div class="best" id="best"></div>
     </div>
 
     <!-- online -->
-    <div id="onlineBox" style="display:none;flex-direction:column;gap:12px">
+    <div id="onlineBox" class="solo" style="display:none">
       <div class="panel">
         <h2>اعمل غرفة</h2>
-        <p>هتطلعلك كود قصير، ابعته لصاحبك يدخل بيه، وتلعبوا نفس الأسئلة في نفس الوقت.</p>
+        <p>هيطلعلك كود قصير، ابعته لصاحبك يدخل بيه، وتلعبوا نفس الأسئلة في نفس الوقت.</p>
         <div class="field">
           <label for="myname">اسمك</label>
           <input id="myname" placeholder="اكتب اسمك" maxlength="14" autocomplete="off">
@@ -394,6 +522,23 @@ const CATS = {
   religion:{name:'دين', ic:'🕌', c:'#14b8a6'},
   physics:{name:'فيزياء', ic:'⚛️', c:'#3b82f6'}
 };
+const ICONS = {
+  all:'<rect x="3.2" y="3.2" width="7.6" height="7.6" rx="2.4"/><rect x="13.2" y="3.2" width="7.6" height="7.6" rx="2.4"/><rect x="3.2" y="13.2" width="7.6" height="7.6" rx="2.4"/><rect x="13.2" y="13.2" width="7.6" height="7.6" rx="2.4"/>',
+  songs:'<circle cx="7" cy="17.2" r="2.8"/><path d="M9.8 17.2V5.6l9-2v9.4"/><circle cx="16" cy="13" r="2.8"/>',
+  series:'<rect x="3" y="4.6" width="18" height="12.4" rx="2.6"/><path d="M8.4 20.6h7.2"/>',
+  films:'<rect x="3" y="4.2" width="18" height="15.6" rx="2.6"/><path d="M7.4 4.2v15.6M16.6 4.2v15.6M3 9.4h18M3 14.6h18"/>',
+  general:'<circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2M12 3.4c2.6 2.7 2.6 14.5 0 17.2M12 3.4c-2.6 2.7-2.6 14.5 0 17.2"/>',
+  culture:'<path d="M12 6.6C10.4 5.2 8.2 4.6 4.8 4.6v13.2c3.4 0 5.6.6 7.2 2 1.6-1.4 3.8-2 7.2-2V4.6c-3.4 0-5.6.6-7.2 2z"/><path d="M12 6.6v13.2"/>',
+  science:'<path d="M9.2 3.2h5.6M10.2 3.2v5.6L5.4 17.2A2.4 2.4 0 0 0 7.6 20.8h8.8a2.4 2.4 0 0 0 2.2-3.6l-4.8-8.4V3.2"/>',
+  history:'<path d="M7 3.2h10M7 20.8h10M8.2 3.2v3.4c0 1.7 3.8 3.3 3.8 5.4s-3.8 3.7-3.8 5.4v3.4M15.8 3.2v3.4c0 1.7-3.8 3.3-3.8 5.4s3.8 3.7 3.8 5.4v3.4"/>',
+  geo:'<path d="M12 20.8s6.6-6 6.6-10.6a6.6 6.6 0 1 0-13.2 0C5.4 14.8 12 20.8 12 20.8z"/><circle cx="12" cy="10" r="2.5"/>',
+  sport:'<circle cx="12" cy="12" r="8.6"/><path d="M12 7.4l4.1 3-1.6 4.8H9.5L7.9 10.4z"/><path d="M12 3.4v4M4.2 10.6l3.7-.2M19.8 10.6l-3.7-.2M7 19.6l2.5-4.4M17 19.6l-2.5-4.4"/>',
+  arts:'<path d="M12 3.4a8.6 8.6 0 0 0 0 17.2c1.7 0 2.2-1.1 1.6-2.3-.7-1.4.3-2.7 1.8-2.7h2.4a3 3 0 0 0 2.8-2.9A8.6 8.6 0 0 0 12 3.4z"/><circle cx="8.2" cy="10.4" r="1.1"/><circle cx="12" cy="7.6" r="1.1"/><circle cx="15.8" cy="10.4" r="1.1"/>',
+  tech:'<rect x="7.2" y="7.2" width="9.6" height="9.6" rx="2.2"/><path d="M10.2 3.2v4M13.8 3.2v4M10.2 16.8v4M13.8 16.8v4M3.2 10.2h4M3.2 13.8h4M16.8 10.2h4M16.8 13.8h4"/>',
+  religion:'<path d="M15.4 3.6a8.6 8.6 0 1 0 0 16.8 7 7 0 1 1 0-16.8z"/><path d="M18.6 9.4l.9 1.9 2 .3-1.5 1.5.4 2-1.8-1-1.8 1 .4-2-1.5-1.5 2-.3z"/>',
+  physics:'<circle cx="12" cy="12" r="2.1"/><ellipse cx="12" cy="12" rx="8.8" ry="3.9"/><ellipse cx="12" cy="12" rx="8.8" ry="3.9" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="8.8" ry="3.9" transform="rotate(-60 12 12)"/>'
+};
+const catIcon = k => '<svg viewBox="0 0 24 24">' + (ICONS[k] || '') + '</svg>';
 const LETTERS = ['أ','ب','ج','د'];
 const LVNAME = {1:'سهل', 2:'متوسط', 3:'صعب', 4:'مستحيل'};
 const QSECONDS = 25;
@@ -510,6 +655,20 @@ const buzz = ms => { try{ navigator.vibrate && navigator.vibrate(ms); }catch(e){
 
 /* ---------- helpers ---------- */
 function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+const arNum = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+function hashStr(str){ let h = 2166136261; for(let i=0;i<str.length;i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function seededRand(seed){ let s = seed >>> 0; return function(){ s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function permOf(n, rnd){ const a = []; for(let i=0;i<n;i++) a.push(i);
+  for(let i=n-1;i>0;i--){ const j = Math.floor(rnd()*(i+1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+/* ترتيب الاختيارات: عشوائي كل مرة في اللعب الفردي، وواحد ثابت لكل سؤال في الأونلاين (كل اللاعبين يشوفوا نفس الترتيب) */
+function optionOrder(q, seedKey){
+  if(seedKey === undefined || seedKey === null) return permOf(q.o.length, Math.random);
+  return permOf(q.o.length, seededRand(hashStr(String(seedKey))));
+}
+function present(q, seedKey){
+  const ord = optionOrder(q, seedKey);
+  return { q, order: ord.map(i => ({ t: q.o[i], ok: i === q.a })) };
+}
 function show(name){ Object.values(screens).forEach(s=>s.classList.remove('on')); screens[name].classList.add('on'); window.scrollTo({top:0}); }
 function code6(){ let s='Q'; for(let i=0;i<5;i++) s += ALPHA[Math.floor(Math.random()*ALPHA.length)]; return s; }
 function uid(){ return 'p'+Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3); }
@@ -520,21 +679,23 @@ function paintHome(){
   const cats = $('cats'); cats.innerHTML='';
   const all = document.createElement('button');
   all.className='cat all'; all.style.setProperty('--c','#a5b4fc');
-  all.innerHTML = `<span class="ic">🎲</span><span>كل المجالات</span><span class="cnt">${QUESTIONS.length} سؤال</span>`;
+  all.innerHTML = `<span class="ic">${catIcon('all')}</span><span>كل المجالات</span><span class="cnt">${arNum(QUESTIONS.length)} سؤال</span>`;
   all.onclick = ()=> startSolo(null);
   cats.appendChild(all);
   Object.keys(CATS).forEach(k=>{
     const n = QUESTIONS.filter(q=>q.c===k).length;
     const b = document.createElement('button');
     b.className='cat'; b.style.setProperty('--c',CATS[k].c);
-    b.innerHTML = `<span class="ic">${CATS[k].ic}</span><span>${CATS[k].name}</span><span class="cnt">${n}</span>`;
+    b.innerHTML = `<span class="ic">${catIcon(k)}</span><span>${CATS[k].name}</span><span class="cnt">${arNum(n)}</span>`;
     b.onclick = ()=> startSolo(k);
     cats.appendChild(b);
   });
   document.querySelectorAll('#lens button').forEach(b=>{
     b.classList.toggle('on', Number(b.dataset.n)===S.perRound);
     b.onclick = ()=>{ S.perRound = Number(b.dataset.n);
-      document.querySelectorAll('#lens button').forEach(x=>x.classList.toggle('on', x===b)); paintBest(); tone(520,.05,'sine',.05,0); };
+      document.querySelectorAll('#lens button').forEach(x=>x.classList.toggle('on', x===b));
+      const ln = $('lenNow'); if(ln) ln.textContent = arNum(S.perRound);
+      paintBest(); tone(520,.05,'sine',.05,0); };
   });
   paintBest();
 }
@@ -565,10 +726,7 @@ function pickQuestions(cat,n,level){
 
 function startSolo(cat){
   S.view='single'; S.cat=cat; S.score=0; S.correct=0; S.wrong=0; S.missed=0; S.i=0;
-  S.list = pickQuestions(cat, S.perRound).map(q=>{
-    const order = shuffle(q.o.map((t,idx)=>({t, ok: idx===q.a})));
-    return {q, order};
-  });
+  S.list = pickQuestions(cat, S.perRound).map(q => present(q));
   $('score').textContent='0'; $('score').className='score'; $('score').style.display='';
   $('board').style.display='none';
   show('game'); renderSingle();
@@ -704,7 +862,7 @@ function nextRunQuestion(){
   if(!fresh.length) fresh = pool.slice();
   const q = fresh[Math.floor(Math.random()*fresh.length)];
   S.usedIds.add(q.id);
-  S.current = {q, order: shuffle(q.o.map((t,idx)=>({t, ok: idx===q.a})))};
+  S.current = present(q);
   show('game');
   renderSingle();
 }
@@ -744,7 +902,7 @@ function pickWheelQuestion(catKey){
   if(!fresh.length) fresh = pool.slice();
   const q = fresh[Math.floor(Math.random()*fresh.length)];
   S.usedIds.add(q.id);
-  S.current = {q, order: shuffle(q.o.map((t,idx)=>({t, ok: idx===q.a})))};
+  S.current = present(q);
 }
 
 function addScore(d){
@@ -964,7 +1122,7 @@ function renderLobby(){
     const b = document.createElement('button');
     b.className='cat'+(r.cat===key?' all':'');
     b.style.setProperty('--c', key==='all' ? '#a5b4fc' : CATS[key].c);
-    b.innerHTML = `<span class="ic">${key==='all'?'🎲':CATS[key].ic}</span><span>${label}</span>`;
+    b.innerHTML = `<span class="ic">${catIcon(key)}</span><span>${label}</span>`;
     b.onclick = ()=>{ if(!O.host) return; O.cat=key; update(O.roomRef,{cat:key}); tone(520,.05,'sine',.05,0); };
     cc.appendChild(b);
   };
@@ -1008,6 +1166,12 @@ async function startOnlineGame(){
   await update(O.roomRef, patch);
 }
 
+/* ترتيب الاختيارات في الأونلاين: نفس الترتيب لكل اللاعبين، وبيتغيّر مع كل سؤال */
+function onlineOrder(q, qi){
+  const r = O.room || {};
+  return optionOrder(q, [O.code||'', qi, r.qStart||0, q.id].join('|'));
+}
+
 function renderOnline(){
   const r = O.room; if(!r || r.status!=='playing') return;
   const ids = r.ids||[];
@@ -1038,22 +1202,25 @@ function renderOnline(){
   });
 
   const box = $('opts');
-  const needPaint = box.dataset.q !== String(qi) || box.dataset.reveal !== String(reveal?1:0);
+  const ord = onlineOrder(q, qi);
+  const correctPos = ord.indexOf(q.a);
+  const paintKey = qi + ':' + (r.qStart||0) + ':' + q.id;
+  const needPaint = box.dataset.q !== paintKey || box.dataset.reveal !== String(reveal?1:0);
   if(needPaint){
-    box.dataset.q = String(qi);
+    box.dataset.q = paintKey;
     box.dataset.reveal = reveal?'1':'0';
     box.innerHTML='';
-    q.o.forEach((t,idx)=>{
+    ord.forEach((oi, pos)=>{
       const b = document.createElement('button');
       b.className='opt';
-      b.innerHTML = `<span class="k">${LETTERS[idx]}</span><span class="tx"></span>`;
-      b.querySelector('.tx').textContent = t;
-      b.dataset.idx = idx;
-      b.onclick = ()=> answerOnline(idx, idx===q.a);
+      b.innerHTML = `<span class="k">${LETTERS[pos]}</span><span class="tx"></span>`;
+      b.querySelector('.tx').textContent = q.o[oi];
+      b.dataset.idx = pos;
+      b.onclick = ()=> answerOnline(pos, pos===correctPos);
       box.appendChild(b);
     });
     // restore my answer state
-    paintOnlineState(q, reveal, ans);
+    paintOnlineState(reveal, ans, correctPos);
     if(reveal){
       $('toast').textContent = 'الإجابة الصح: '+q.o[q.a];
       $('toast').className='toast ok';
@@ -1064,19 +1231,19 @@ function renderOnline(){
       $('toast').textContent=''; $('toast').className='toast';
     }
   } else {
-    paintOnlineState(q, reveal, ans);
+    paintOnlineState(reveal, ans, correctPos);
   }
   updateTimerBar();
 }
 
-function paintOnlineState(q, reveal, ans){
+function paintOnlineState(reveal, ans, correctPos){
   const mine = ans[O.pid];
   [...$('opts').children].forEach(b=>{
     const idx = Number(b.dataset.idx);
     b.className='opt';
     if(reveal){
       b.disabled = true;
-      if(idx===q.a) b.classList.add('correct');
+      if(idx===correctPos) b.classList.add('correct');
       else if(mine && mine.i===idx) b.classList.add('wrong');
       else b.classList.add('dim');
     } else if(mine){
@@ -1107,7 +1274,8 @@ async function answerOnline(idx, ok){
   const qi = r.qIndex;
   const cur = (r.players[O.pid]||{}).score||0;
   const next = cur + (ok?1:-1);
-  paintOnlineState(byId.get(r.ids[qi]), false, {[O.pid]:{i:idx, ok: ok?1:0}});
+  const curQ = byId.get(r.ids[qi]);
+  paintOnlineState(false, {[O.pid]:{i:idx, ok: ok?1:0}}, onlineOrder(curQ, qi).indexOf(curQ.a));
   $('toast').textContent='مستني الباقي…'; $('toast').className='toast';
   if(ok){ sndOk(); buzz(18); } else { sndNo(); buzz(60); }
   try{
@@ -1162,6 +1330,7 @@ document.querySelectorAll('#lensLv button').forEach(b=>{
     tone(520,.05,'sine',.05,0);
   };
 });
+$('quickStart').onclick = ()=> startSolo(null);
 $('runStart').onclick = ()=> startRun();
 $('wheelStart').onclick = ()=> startWheelRound();
 $('spinBtn').onclick = ()=>{ if(O.room) hostSpin(); else spinSolo(); };
@@ -1191,6 +1360,8 @@ $('change').onclick = ()=>{
 };
 
 /* boot */
+const qt = $('qTotal'); if(qt) qt.textContent = arNum(QUESTIONS.length) + ' سؤال';
+const ln0 = $('lenNow'); if(ln0) ln0.textContent = arNum(S.perRound);
 initializeApp(FB);
 const db = getDatabase();
 O.db = db;
